@@ -1,7 +1,7 @@
 {
- "code": 8,
- "name": "0.8",
- "apk": "https://raw.githubusercontent.com/ksh118/bookfinder-download/main/apk/sannae-bookfinder-0.8.apk",
- "size": 46228172,
- "notes": "카메라·'이 책이 맞나요?' 동안 뒤 지도는 손대도 안 움직임 · 카드 옆 흐림이 딱 끊기던 것 고침 (지도 버튼도 안 흐려짐) · 설정은 늘 맨 위(화면)부터 열림"
+ "code": 9,
+ "name": "0.9",
+ "apk": "https://raw.githubusercontent.com/ksh118/bookfinder-download/main/apk/sannae-bookfinder-0.9.apk",
+ "size": 46246688,
+ "notes": "와이파이가 끊기면 왼쪽 위에 빨간 표시가 떠요 · '관리 서버와 연결할 수 없어요' 창에서 바로 와이파이 연결하기 · 설정 → 도서 목록·관리에 와이파이 상태와 연결하기 버튼"
 }
