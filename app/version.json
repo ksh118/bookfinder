@@ -1,7 +1,7 @@
 {
- "code": 7,
- "name": "0.7",
- "apk": "https://raw.githubusercontent.com/ksh118/bookfinder-download/main/apk/sannae-bookfinder-0.7.apk",
- "size": 46228008,
- "notes": "홈: 찾기 칸 맨 위, 카메라로 찾기는 바로 밑, 그 밑에 최근에 찾은 책"
+ "code": 8,
+ "name": "0.8",
+ "apk": "https://raw.githubusercontent.com/ksh118/bookfinder-download/main/apk/sannae-bookfinder-0.8.apk",
+ "size": 46228172,
+ "notes": "카메라·'이 책이 맞나요?' 동안 뒤 지도는 손대도 안 움직임 · 카드 옆 흐림이 딱 끊기던 것 고침 (지도 버튼도 안 흐려짐) · 설정은 늘 맨 위(화면)부터 열림"
 }
