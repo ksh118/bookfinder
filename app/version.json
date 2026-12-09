@@ -1,7 +1,7 @@
 {
- "code": 5,
- "name": "0.5",
- "apk": "https://raw.githubusercontent.com/ksh118/bookfinder-download/main/apk/sannae-bookfinder-0.5.apk",
- "size": 46227480,
- "notes": "오른쪽 카드 배치로 돌아감 (카메라는 왼쪽으로 길게, 정사각형) · '이 책이 맞나요?'도 카메라와 같은 크기 · 앱 안에서 업데이트 (설정 → 업데이트) · 관리 주소 sanbookfinderad.kro.kr · 지도를 톡 누르기만 해도 '곧 처음 화면으로'가 뜨던 것 고침 · 이 버전은 손으로 한 번 설치해야 해요 (업데이트 기능이 처음 들어간 버전)"
+ "code": 6,
+ "name": "0.6",
+ "apk": "https://raw.githubusercontent.com/ksh118/bookfinder-download/main/apk/sannae-bookfinder-0.6.apk",
+ "size": 46227984,
+ "notes": "홈: 찾기 칸을 위에 크게, 카메라로 찾기는 맨 아래로 · 설정: 왼쪽 메뉴를 내려도 '< 설정' 버튼이 위에 붙어 있게 · 버전 번호를 업데이트마다 올림 (앱 정보에 0.6으로 보여요)"
 }
