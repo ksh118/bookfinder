@@ -1,7 +1,7 @@
 {
- "code": 9,
- "name": "0.9",
- "apk": "https://raw.githubusercontent.com/ksh118/bookfinder-download/main/apk/sannae-bookfinder-0.9.apk",
- "size": 46246688,
- "notes": "와이파이가 끊기면 왼쪽 위에 빨간 표시가 떠요 · '관리 서버와 연결할 수 없어요' 창에서 바로 와이파이 연결하기 · 설정 → 도서 목록·관리에 와이파이 상태와 연결하기 버튼"
+ "code": 10,
+ "name": "1.0",
+ "apk": "https://raw.githubusercontent.com/ksh118/bookfinder-download/main/apk/sannae-bookfinder-1.0.apk",
+ "size": 46251284,
+ "notes": "처음 화면을 큰 버튼 메뉴로 바꿈 (찾기 · 카메라 · 도서관 지도 · 최근에 찾은 책 · 많이 찾은 책) · 도서관 지도만 크게 보기 (책장 번호를 누르면 안내판) · 많이 찾은 책 순위 (이 태블릿에서 센 것) · 설정 → 화면 → 처음 화면에서 예전 지도 화면으로 바꿀 수 있음 · 현위치를 누를 때도 설정 비밀번호를 물어봄"
 }
