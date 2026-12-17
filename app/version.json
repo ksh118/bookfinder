@@ -1,7 +1,7 @@
 {
- "code": 11,
- "name": "1.1",
- "apk": "https://raw.githubusercontent.com/ksh118/bookfinder-download/main/apk/sannae-bookfinder-1.1.apk",
- "size": 46254492,
- "notes": "찾기 · 최근에 찾은 책 · 많이 찾은 책이 화면 전체로 나와요 · 카메라도 화면 전체로 (왼쪽 카메라, 오른쪽 찍는 방법) · 바코드를 읽으면 찍은 화면이 오른쪽 '이 책이 맞나요?' 상자로 줄어들어요 · 지도는 '도서관 지도'를 누를 때와 책을 찾을 때만 나와요 · 메뉴 화면 옆에 지도가 조금 남아 보이던 것 고침"
+ "code": 12,
+ "name": "1.2",
+ "apk": "https://raw.githubusercontent.com/ksh118/bookfinder-download/main/apk/sannae-bookfinder-1.2.apk",
+ "size": 46254496,
+ "notes": "카메라에서 '이 책이 맞나요?' 상자로 줄어들 때 뒤에 회색 네모가 잠깐 보이던 것 고침"
 }
